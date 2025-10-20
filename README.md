@@ -7,6 +7,13 @@ This version recreates the same functionality in **modern C++17**, using **SFML*
 
 ---
 
+## 🖼️ Screenshot
+
+Here’s a preview of the A* Pathfinding Visualization:
+
+![A* Pathfinding Demo](media/demo.png)
+
+
 ## 🚀 Features
 
 - Real-time **A*** pathfinding visualization  
